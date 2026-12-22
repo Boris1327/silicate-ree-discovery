@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="SILICATE-REE DISCOVERY is an independent research initiative investigating new scientific approaches to complex mineral processing and critical-metal recovery.">
+<title>SILICATE-REE DISCOVERY — Research Initiative</title>
+<style>
+:root{--bg:#08110f;--panel:#101d19;--panel2:#14241e;--ink:#edf4ee;--muted:#a9b9ae;--line:#294137;--lime:#c5e68b;--mint:#75c5a1;--gold:#e5c27b;--max:1160px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:var(--lime);text-decoration:none}a:hover{text-decoration:underline}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(8,17,15,.9);backdrop-filter:blur(16px);border-bottom:1px solid rgba(117,197,161,.18)}.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:12px;font-weight:750;letter-spacing:.08em;font-size:13px}.mark{width:34px;height:34px;border:1px solid var(--mint);border-radius:10px;display:grid;place-items:center;color:var(--lime);font-size:18px}.navlinks{display:flex;gap:21px;font-size:12px;color:var(--muted)}.navlinks a{color:inherit}.navlinks a:hover{color:var(--lime)}
+.hero{padding:104px 0 78px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 82% 25%,rgba(80,143,108,.22),transparent 36%),linear-gradient(180deg,#0b1712 0%,var(--bg) 100%);border-bottom:1px solid var(--line)}.eyebrow{color:var(--lime);font-size:11px;font-weight:750;letter-spacing:.19em;text-transform:uppercase}.hero h1{font-size:clamp(42px,7vw,78px);line-height:1.02;letter-spacing:-.055em;max-width:900px;margin:20px 0 24px}.hero h1 span{color:var(--lime)}.lead{font-size:clamp(17px,2vw,21px);line-height:1.55;color:#c4d2c8;max-width:780px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}.btn{display:inline-flex;align-items:center;gap:9px;padding:12px 17px;border-radius:8px;font-weight:700;font-size:13px;border:1px solid var(--line)}.btn.primary{background:var(--lime);color:#102016;border-color:var(--lime)}.btn.secondary{color:var(--ink);background:rgba(255,255,255,.025)}.hero-meta{display:flex;gap:34px;flex-wrap:wrap;margin-top:60px;padding-top:22px;border-top:1px solid var(--line);color:var(--muted);font-size:12px}.hero-meta strong{display:block;color:var(--ink);font-size:14px;margin-bottom:3px}
+section{padding:82px 0;border-bottom:1px solid rgba(41,65,55,.75)}.section-head{display:grid;grid-template-columns:220px 1fr;gap:34px;margin-bottom:38px}.kicker{color:var(--mint);font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}.section-head h2{font-size:clamp(28px,4vw,43px);line-height:1.12;letter-spacing:-.035em;margin:8px 0 12px}.section-head p{color:var(--muted);max-width:760px;margin:0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{background:linear-gradient(145deg,var(--panel),#0d1915);border:1px solid var(--line);border-radius:12px;padding:23px}.card .num{color:var(--lime);font-size:12px;letter-spacing:.12em;font-weight:800}.card h3{font-size:18px;margin:13px 0 8px}.card p{color:var(--muted);font-size:14px;margin:0}.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}.feature{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:28px}.feature h3{font-size:21px;margin:0 0 10px}.feature p{color:var(--muted);margin:0}.tagrow{display:flex;gap:8px;flex-wrap:wrap;margin-top:19px}.tag{border:1px solid #355344;color:#c5d9c9;border-radius:100px;padding:5px 10px;font-size:11px}
+.callout{border-left:3px solid var(--lime);background:rgba(197,230,139,.06);padding:19px 22px;color:#d4e0d6;border-radius:0 8px 8px 0;margin-top:22px}.mineral{display:grid;grid-template-columns:1.15fr .85fr;gap:20px;align-items:stretch}.mineral-visual{min-height:320px;border-radius:14px;border:1px solid var(--line);background:radial-gradient(circle at 50% 48%,rgba(135,191,133,.25),transparent 35%),linear-gradient(135deg,#14251d,#09120f);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}.crystal{width:190px;height:220px;filter:drop-shadow(0 20px 30px rgba(0,0,0,.4))}.mineral-visual small{position:absolute;bottom:18px;left:20px;color:var(--muted);font-size:10px;letter-spacing:.1em;text-transform:uppercase}.facts{display:grid;grid-template-columns:1fr 1fr;gap:10px}.fact{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px}.fact strong{display:block;color:var(--lime);font-size:21px;line-height:1.2}.fact span{font-size:11px;color:var(--muted)}
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;counter-reset:step}.step{counter-increment:step;padding:20px 17px;border:1px solid var(--line);border-radius:10px;background:var(--panel);position:relative}.step:before{content:"0" counter(step);color:var(--lime);font-size:12px;font-weight:800;letter-spacing:.12em}.step h3{font-size:15px;margin:12px 0 7px}.step p{font-size:12px;color:var(--muted);margin:0}.discipline{display:flex;align-items:flex-start;gap:12px;padding:15px 0;border-bottom:1px solid var(--line)}.discipline:last-child{border:0}.dot{width:8px;height:8px;border-radius:50%;background:var(--lime);margin-top:9px;flex:none}.discipline strong{display:block;font-size:14px}.discipline span{display:block;color:var(--muted);font-size:12px}
+.matrix{width:100%;border-collapse:collapse;font-size:13px}.matrix th{text-align:left;color:var(--lime);font-size:11px;text-transform:uppercase;letter-spacing:.1em;font-weight:750}.matrix th,.matrix td{padding:14px 12px;border-bottom:1px solid var(--line);vertical-align:top}.matrix td{color:#c3d0c6}.status{white-space:nowrap;color:var(--gold);font-size:11px;font-weight:750}
+.timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.phase{border-top:2px solid var(--mint);padding:17px 4px}.phase .period{color:var(--lime);font-size:11px;font-weight:800;letter-spacing:.12em}.phase h3{font-size:16px;margin:8px 0}.phase p{font-size:12px;color:var(--muted);margin:0}
+.principles{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.principle{padding:19px;border:1px solid var(--line);border-radius:10px;background:var(--panel)}.principle strong{display:block;margin-bottom:5px}.principle span{font-size:13px;color:var(--muted)}
+footer{padding:36px 0 50px;color:var(--muted);font-size:12px}.foot{display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap}.notice{font-size:11px;color:#8fa296;max-width:780px;margin-top:16px}
+@media(max-width:800px){.navlinks{display:none}.section-head{grid-template-columns:1fr;gap:10px}.grid{grid-template-columns:1fr 1fr}.mineral{grid-template-columns:1fr}.process{grid-template-columns:1fr 1fr}.timeline{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.wrap{width:min(100% - 30px,var(--max))}.hero{padding:76px 0 50px}.hero-meta{gap:18px}.grid,.two,.principles,.process,.timeline{grid-template-columns:1fr}section{padding:60px 0}.matrix{font-size:11px}.matrix th,.matrix td{padding:10px 6px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#top"><span class="mark">S</span><span>SILICATE-REE<br><small style="font-weight:500;color:#9eb2a4;letter-spacing:.15em">DISCOVERY</small></span></a>
+  <nav class="navlinks"><a href="#challenge">Challenge</a><a href="#approach">Approach</a><a href="#eudialyte">Eudialyte</a><a href="#research">Research</a><a href="#roadmap">Roadmap</a><a href="#principles">Principles</a></nav>
+</div></header>
+<main id="top">
+<div class="hero"><div class="wrap">
+  <div class="eyebrow">Independent research initiative · Complex mineral systems</div>
+  <h1>Making complex minerals <span>understandable.</span><br>Making critical metals recoverable.</h1>
+  <p class="lead">SILICATE-REE DISCOVERY investigates the scientific barriers that make valuable mineral resources difficult to process. We combine mineralogy, chemistry, computational methods and AI-assisted research to explore new pathways for critical-metal recovery.</p>
+  <div class="hero-actions"><a class="btn primary" href="#challenge">Explore the research ↓</a><a class="btn secondary" href="#roadmap">12-month research roadmap</a></div>
+  <div class="hero-meta"><div><strong>Research focus</strong>Complex mineral processing</div><div><strong>Initial case study</strong>Eudialyte · Kola Peninsula</div><div><strong>Time horizon</strong>6–12 months</div><div><strong>Organisation</strong>Independent initiative</div></div>
+</div></div>
+
+<section id="challenge"><div class="wrap">
+  <div class="section-head"><div class="kicker">01 / The challenge</div><div><h2>A resource can be rich in metals and still be difficult to use.</h2><p>Critical-metal supply is not determined by geology alone. A mineral deposit becomes an industrial resource only when its valuable elements can be liberated, separated, purified and recovered at acceptable cost and environmental impact. Complex mineralogy can make each of these steps difficult.</p></div></div>
+  <div class="grid">
+    <article class="card"><div class="num">01 — STRUCTURE</div><h3>Complex crystal chemistry</h3><p>Valuable elements may occupy different sites in intricate mineral structures. Their distribution, substitutions and bonding environments influence how the mineral reacts and which conditions are required for decomposition.</p></article>
+    <article class="card"><div class="num">02 — REACTION</div><h3>Incomplete or inefficient decomposition</h3><p>Reagents must access and break down the mineral matrix. Reaction pathways, kinetics, passivation and secondary phases can limit extraction or increase process severity.</p></article>
+    <article class="card"><div class="num">03 — SILICATES</div><h3>Silica behaviour and gel formation</h3><p>Silicate-rich feeds can generate dissolved and polymerised silica. Gel formation and poorly controlled precipitation may complicate filtration, solid–liquid separation and downstream purification.</p></article>
+    <article class="card"><div class="num">04 — SELECTIVITY</div><h3>Separating co-existing metals</h3><p>Rare earth elements and metals such as Zr, Hf and Nb can behave differently across pH, redox and ligand conditions. Selectivity must be understood rather than assumed.</p></article>
+    <article class="card"><div class="num">05 — ECONOMICS</div><h3>Reagent and energy intensity</h3><p>High consumption of acids, bases, water or energy can undermine an otherwise technically successful flowsheet. The full mass and energy balance matters.</p></article>
+    <article class="card"><div class="num">06 — VALIDATION</div><h3>From hypothesis to evidence</h3><p>A plausible mechanism is not yet a process. It must survive thermodynamic, kinetic, mass-balance and ultimately experimental checks, with uncertainty made explicit.</p></article>
+  </div>
+  <div class="callout"><strong>Research question.</strong> Can a deeper, predictive understanding of mineral structure and reaction chemistry reveal alternative decomposition and separation mechanisms that make complex mineral resources more technically and economically accessible?</div>
+</div></section>
+
+<section id="approach"><div class="wrap">
+  <div class="section-head"><div class="kicker">02 / Research strategy</div><div><h2>Start with mechanisms. Build technology from evidence.</h2><p>The initiative is not limited to optimising one existing flowsheet. It seeks to understand why current approaches encounter bottlenecks, then evaluate multiple independent explanations and possible alternatives before proposing engineering changes.</p></div></div>
+  <div class="two">
+    <div class="feature"><h3>Fundamental, multi-scale investigation</h3><p>Connect atomic-scale structure and aqueous speciation to reaction pathways, phase formation, process conditions and overall material balances. Use the smallest explanatory model that can be tested against available evidence.</p><div class="tagrow"><span class="tag">Crystal chemistry</span><span class="tag">Thermodynamics</span><span class="tag">Kinetics</span><span class="tag">Solution chemistry</span></div></div>
+    <div class="feature"><h3>AI-supported research environment</h3><p>Use AI as a research assistant and workflow coordinator—not as an authority. The system should retrieve and compare evidence, generate competing hypotheses, write and run analysis code, and expose contradictions for human review.</p><div class="tagrow"><span class="tag">Scientific agents</span><span class="tag">Reproducible code</span><span class="tag">Evidence tracking</span><span class="tag">Model checking</span></div></div>
+  </div>
+  <div style="margin-top:28px" class="process">
+    <div class="step"><h3>Map the evidence</h3><p>Review scientific literature, patents, mineralogical data and known process routes. Record sources, assumptions and unresolved questions.</p></div>
+    <div class="step"><h3>Explain the bottleneck</h3><p>Build chemical and physical descriptions of the limiting phenomena, from crystal structure to solution and solid phases.</p></div>
+    <div class="step"><h3>Generate and test</h3><p>Compare competing hypotheses using calculations, thermodynamic data, scripts and sensitivity analysis.</p></div>
+    <div class="step"><h3>Validate and prioritise</h3><p>Check mass balance, uncertainty and feasibility. Select only mechanisms that justify further experimental investigation.</p></div>
+  </div>
+</div></section>
+
+<section id="eudialyte"><div class="wrap">
+  <div class="section-head"><div class="kicker">03 / Initial case study</div><div><h2>Eudialyte: a demanding test for a broader method.</h2><p>Eudialyte-group minerals are complex silicates associated with alkaline igneous rocks. Their composition can include zirconium, sodium, calcium, iron, manganese, niobium and rare earth elements. This combination makes them scientifically interesting—and difficult to process selectively.</p></div></div>
+  <div class="mineral">
+    <div class="mineral-visual">
+      <svg class="crystal" viewBox="0 0 200 230" role="img" aria-label="Abstract geometric crystal illustration"><defs><linearGradient id="a" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#b6d98b"/><stop offset="1" stop-color="#467d66"/></linearGradient><linearGradient id="b" x1="0" x2="1"><stop stop-color="#6ba68a"/><stop offset="1" stop-color="#203d32"/></linearGradient></defs><path d="M100 8 164 49 181 135 118 216 39 176 17 86Z" fill="url(#a)" stroke="#d4edb0" stroke-width="2"/><path d="M100 8 105 112 17 86Z" fill="#b9d990" opacity=".8"/><path d="M100 8 164 49 105 112Z" fill="#6ca985"/><path d="M164 49 181 135 105 112Z" fill="#315e4a"/><path d="M181 135 118 216 105 112Z" fill="url(#b)"/><path d="M118 216 39 176 105 112Z" fill="#4e8d70"/><path d="M39 176 17 86 105 112Z" fill="#8bbd81"/><path d="M105 112 100 8" stroke="#e1f3c1" opacity=".5"/><path d="M105 112 118 216" stroke="#d0edb1" opacity=".35"/></svg>
+      <small>Conceptual mineral illustration · not a crystallographic model</small>
+    </div>
+    <div>
+      <div class="facts">
+        <div class="fact"><strong>Zr</strong><span>Zirconium-bearing mineral group</span></div>
+        <div class="fact"><strong>REE</strong><span>Rare earth elements</span></div>
+        <div class="fact"><strong>Nb</strong><span>Potential niobium values</span></div>
+        <div class="fact"><strong>Si</strong><span>Silicate-rich mineral matrix</span></div>
+      </div>
+      <div class="callout" style="margin-top:12px"><strong>Why start here?</strong> Eudialyte combines valuable metals within a chemically and structurally complex silicate matrix. It provides a demanding case for studying mineral decomposition, silica behaviour and selective recovery in an integrated way.</div>
+    </div>
+  </div>
+  <div class="two" style="margin-top:18px">
+    <div class="feature"><h3>Scientific questions</h3><p>How does the eudialyte structure respond to different chemical environments? Which species and secondary phases control dissolution? Under what conditions does silica remain manageable? Where do valuable elements partition during reaction and separation?</p></div>
+    <div class="feature"><h3>Transfer beyond one mineral</h3><p>The aim is to develop reusable research methods and computational workflows. Insights may later be assessed against other complex silicate, alkaline and rare-metal mineral systems—but transferability must be demonstrated case by case.</p></div>
+  </div>
+</div></section>
+
+<section id="research"><div class="wrap">
+  <div class="section-head"><div class="kicker">04 / Research architecture</div><div><h2>One problem. Several connected scientific layers.</h2><p>The work spans disciplines because no single field can explain the complete process. Each layer should produce explicit inputs and outputs for the next, while retaining links to the original evidence.</p></div></div>
+  <div class="two">
+    <div class="feature">
+      <div class="discipline"><i class="dot"></i><div><strong>Mineralogy and crystallography</strong><span>Structure, composition, substitutions, mineral phases and liberation.</span></div></div>
+      <div class="discipline"><i class="dot"></i><div><strong>Physical and mathematical chemistry</strong><span>Equilibria, chemical potentials, speciation and quantitative relationships.</span></div></div>
+      <div class="discipline"><i class="dot"></i><div><strong>Thermodynamics</strong><span>Stability fields, phase formation, reaction feasibility and data uncertainty.</span></div></div>
+      <div class="discipline"><i class="dot"></i><div><strong>Kinetics and transport</strong><span>Rate-limiting steps, interfacial processes, diffusion and passivation.</span></div></div>
+    </div>
+    <div class="feature">
+      <div class="discipline"><i class="dot"></i><div><strong>Aqueous and coordination chemistry</strong><span>Metal speciation, complexation, hydrolysis and precipitation.</span></div></div>
+      <div class="discipline"><i class="dot"></i><div><strong>Hydrometallurgy and separations</strong><span>Leaching, solid–liquid separation, purification and recovery routes.</span></div></div>
+      <div class="discipline"><i class="dot"></i><div><strong>Computational modelling</strong><span>Data processing, numerical calculations, simulation and sensitivity analysis.</span></div></div>
+      <div class="discipline"><i class="dot"></i><div><strong>Scientific software and AI</strong><span>Literature retrieval, hypothesis management, code execution and reproducibility.</span></div></div>
+    </div>
+  </div>
+  <h3 style="margin:36px 0 12px;font-size:19px">Research workflow and evidence status</h3>
+  <div style="overflow-x:auto"><table class="matrix"><thead><tr><th>Workstream</th><th>Key output</th><th>Evidence standard</th></tr></thead><tbody>
+    <tr><td>Literature and patent mapping</td><td>Traceable knowledge base; comparison of reported methods and claims</td><td class="status">Source-backed</td></tr>
+    <tr><td>Mineral and process problem definition</td><td>Structured bottleneck map and research questions</td><td class="status">Documented / to refine</td></tr>
+    <tr><td>Mechanistic hypotheses</td><td>Competing explanations with assumptions and predictions</td><td class="status">Hypotheses</td></tr>
+    <tr><td>Computational analysis</td><td>Reproducible scripts, calculations and sensitivity tests</td><td class="status">To be validated</td></tr>
+    <tr><td>Experimental validation</td><td>Bench-scale measurements and comparison with model predictions</td><td class="status">Future stage</td></tr>
+  </tbody></table></div>
+</div></section>
+
+<section id="roadmap"><div class="wrap">
+  <div class="section-head"><div class="kicker">05 / 6–12 month plan</div><div><h2>Build the research capability, then use it to test ideas.</h2><p>The near-term objective is a credible, reproducible computational research prototype and a prioritised set of scientific questions—not a claim of a finished industrial process.</p></div></div>
+  <div class="timeline">
+    <div class="phase"><div class="period">MONTHS 1–3</div><h3>Knowledge foundation</h3><p>Organise literature, patents, mineralogical and process data. Define a consistent evidence schema, glossary and bottleneck map. Establish baseline calculations.</p></div>
+    <div class="phase"><div class="period">MONTHS 3–6</div><h3>Research system prototype</h3><p>Develop AI-assisted retrieval and hypothesis workflows, computational notebooks, structured datasets and source-linked research records.</p></div>
+    <div class="phase"><div class="period">MONTHS 6–9</div><h3>Mechanism evaluation</h3><p>Test selected hypotheses with thermodynamic and chemical calculations, sensitivity analysis and comparison against published observations.</p></div>
+    <div class="phase"><div class="period">MONTHS 9–12</div><h3>Prioritisation and release</h3><p>Document reproducible results, publish suitable non-confidential datasets or software, and define experiments needed for further validation.</p></div>
+  </div>
+  <div class="grid" style="margin-top:28px">
+    <article class="card"><div class="num">DELIVERABLE 01</div><h3>Research software prototype</h3><p>A modular environment for evidence retrieval, hypothesis tracking, calculations and reproducible analysis.</p></article>
+    <article class="card"><div class="num">DELIVERABLE 02</div><h3>Structured datasets</h3><p>Curated, source-linked data on mineral composition, reported process conditions and relevant chemical properties, subject to licensing.</p></article>
+    <article class="card"><div class="num">DELIVERABLE 03</div><h3>Technical research reports</h3><p>Transparent assessments of selected mechanisms, assumptions, uncertainties, negative results and next experiments.</p></article>
+  </div>
+</div></section>
+
+<section id="principles"><div class="wrap">
+  <div class="section-head"><div class="kicker">06 / Research principles</div><div><h2>Ambition with scientific discipline.</h2><p>AI can accelerate research, but it can also produce convincing errors. The project is designed around traceability, independent checks and clear separation between what is known and what remains speculative.</p></div></div>
+  <div class="principles">
+    <div class="principle"><strong>Evidence before claims</strong><span>Every important factual statement should be traceable to a source, dataset or explicit calculation.</span></div>
+    <div class="principle"><strong>Facts ≠ hypotheses</strong><span>Reported observations, derived calculations, proposed mechanisms and experimentally validated findings are labelled separately.</span></div>
+    <div class="principle"><strong>Multiple explanations</strong><span>Competing hypotheses are compared rather than accepting the first plausible AI-generated answer.</span></div>
+    <div class="principle"><strong>Reproducibility</strong><span>Methods, code, input data, assumptions and uncertainty should be recorded so results can be independently checked.</span></div>
+    <div class="principle"><strong>Human scientific judgement</strong><span>AI supports investigation and learning; responsibility for interpretation and research decisions remains with the project.</span></div>
+    <div class="principle"><strong>Responsible disclosure</strong><span>Non-confidential methods and validated outputs may be shared. Potentially patentable findings require appropriate review before publication.</span></div>
+  </div>
+</div></section>
+
+<section id="organisation"><div class="wrap">
+  <div class="section-head"><div class="kicker">07 / About the initiative</div><div><h2>Independent, interdisciplinary and in development.</h2><p>SILICATE-REE DISCOVERY is an independent, self-directed research initiative. It is not presented as an accredited university laboratory, an established research centre or an industrial pilot facility. The project is currently developing its research framework, computational capabilities and evidence base.</p></div></div>
+  <div class="two">
+    <div class="feature"><h3>Mission</h3><p>Develop a scientifically grounded approach to understanding and overcoming the processing barriers of complex mineral resources, starting with eudialyte and expanding only where methods can be meaningfully tested.</p></div>
+    <div class="feature"><h3>Why agentic development tools?</h3><p>Research requires a connected set of tools: code, data pipelines, scientific references, numerical models and documentation. An agentic development environment such as Google Antigravity can help build and maintain this infrastructure while keeping workflows inspectable and reproducible.</p></div>
+  </div>
+  <p class="notice">Research status note: this website describes the initiative's research direction, working framework and planned outputs. It does not claim that proposed mechanisms have been experimentally confirmed, that a new extraction process has been demonstrated, or that industrial performance targets have been independently verified. Any figures from third-party project concepts or process documents must be treated as source claims until independently audited.</p>
+</div></section>
+</main>
+<footer><div class="wrap foot"><div><strong style="color:var(--ink);letter-spacing:.08em">SILICATE-REE DISCOVERY</strong><div>Independent research initiative · Complex mineral systems</div></div><div><a href="#top">Back to top ↑</a></div></div><div class="wrap notice">This page is a public, high-level overview. It intentionally excludes confidential process details and unvalidated proprietary hypotheses.</div></footer>
+</body></html>
